@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+joblib
+python-multipart
+pydantic
+sqlalchemy
+jinja2
+python-jose[cryptography]
+passlib[bcrypt]
+websockets
